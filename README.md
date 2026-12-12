@@ -88,13 +88,6 @@ For a table or a chart credit:
 Source: FuelRate, https://fuelrate.in/data/
 ```
 
-## Licence
+## Reuse and attribution
 
-The data in this repository is published under the [Creative Commons Attribution 4.0 International
-licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, redistribute and
-adapt it for any purpose, including commercially, as long as you credit FuelRate and link back to
-<https://fuelrate.in/data/>. The full licence text is in [LICENSE](LICENSE).
-
-The prices themselves are published by the sources named in the `source` column. FuelRate's
-contribution is collecting them into one record, keeping the gaps visible, and publishing the result
-under terms that allow reuse.
+The record is downloadable, and every reading carries its source and date. The price figures are their publishers' and are not relicenced here. FuelRate's compilation and formatting are its own.
