@@ -8,7 +8,7 @@ published as a web table. The CSV in this repository is written by `build_datase
 
 ## The file
 
-`fuel-prices-history.csv` holds 2,777 rows at this release, one row per reading.
+`fuel-prices-history.csv` holds 5,583 rows at this release, one row per reading.
 
 | Column | Meaning |
 | --- | --- |
@@ -27,16 +27,19 @@ across fuels. Petrol and diesel are per litre.
 
 | Fuel | Unit | Cities | Rows | First reading | Last reading |
 | --- | --- | --- | --- | --- | --- |
-| petrol | litre | 100 | 1,221 | 2026-11-27 | 2026-12-12 |
-| diesel | litre | 100 | 1,216 | 2026-11-27 | 2026-12-12 |
-| cng | kg | 70 | 140 | 2026-12-11 | 2026-12-12 |
-| lpg | 14.2 kg cylinder | 100 | 200 | 2026-12-11 | 2026-12-12 |
+| petrol | litre | 100 | 2,234 | 2026-11-27 | 2026-12-23 |
+| diesel | litre | 100 | 2,316 | 2026-11-27 | 2026-12-23 |
+| cng | kg | 33 | 33 | 2026-05-27 | 2026-12-21 |
+| lpg | 14.2 kg cylinder | 100 | 1,000 | 2026-12-11 | 2026-12-21 |
 
 **A missing day means the capture did not run, not that the price stayed the same.** There is no row
 for a day we did not read, and nothing in this file is filled in, interpolated or carried forward.
 Three days inside the petrol and diesel range have no readings at all: 28 November, 5 December and
-6 December 2026. CNG and LPG start on 11 December because that is when collection for those two began;
-CNG has fewer cities because not every city in the list has a retail CNG network we could source.
+6 December 2026. LPG starts on 11 December because that is when collection for it began. CNG starts
+earlier, on 27 May 2026, because those rows come from the city gas distributors' own rate notices,
+which each distributor dates to the day it revised the rate; that is also why CNG has one row per
+city rather than one per day, and why it covers 33 cities rather than 100: not every city in the
+list has a retail CNG network we could source.
 
 ## Where the numbers come from
 
@@ -78,8 +81,8 @@ build uses, trimmed to the fields the CSV needs. Only the Python standard librar
 If you use it, this is the sentence to use:
 
 ```
-FuelRate, "Indian city fuel prices, 27 November 2026 to 12 December 2026" (dataset),
-https://fuelrate.in/data/, accessed 12 December 2026.
+FuelRate, "Indian city fuel prices, 27 May 2026 to 23 December 2026" (dataset),
+https://fuelrate.in/data/, accessed 24 December 2026.
 ```
 
 For a table or a chart credit:
