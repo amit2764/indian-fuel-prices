@@ -91,6 +91,22 @@ For a table or a chart credit:
 Source: FuelRate, https://fuelrate.in/data/
 ```
 
+## Cite this dataset
+
+Concept DOI: **10.5281/zenodo.25616873** — https://doi.org/10.5281/zenodo.25616873
+
+Suggested citation:
+
+```
+Kaushal, A. (2026). FuelRate India fuel price record: daily petrol, diesel, CNG and LPG readings for Indian cities [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25616873
+```
+
+The four-metro series (daily petrol and diesel for Delhi, Mumbai, Kolkata and Chennai, 16 June 2017 onwards) is deposited separately: https://doi.org/10.5281/zenodo.25574930
+
+Cite the **concept DOI**, never a version DOI. Zenodo mints a new version DOI every time the deposit is refreshed, and the concept DOI always resolves to the latest version, so a citation that uses it stays valid. A `CITATION.cff` in this repository carries the same DOI for tools that read it.
+
+Licence: the price figures remain their publishers' (each row names its source); the compilation and formatting are FuelRate's. Terms: https://fuelrate.in/licence/
+
 ## Reuse and attribution
 
 The record is downloadable, and every reading carries its source and date. The price figures are their publishers' and are not relicenced here. FuelRate's compilation and formatting are its own.
