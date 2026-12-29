@@ -1,14 +1,14 @@
 # Indian city fuel prices
 
-Daily retail fuel prices for 100 Indian cities: petrol, diesel, CNG and LPG, one row per city, fuel and day.
+Daily retail fuel prices for 107 Indian cities: petrol, diesel, CNG and LPG, one row per city, fuel and day.
 
 This is the dataset behind [fuelrate.in/data](https://fuelrate.in/data/), where the same figures are also
-published as a web table. The CSV in this repository is written by `build_dataset.py` from
+published as a web table. It is refreshed when there are new readings to carry, not on a fixed calendar. The CSV in this repository is written by `build_dataset.py` from
 `cities.json`; `python3 build_dataset.py --check` fails if the file and the script ever disagree.
 
 ## The file
 
-`fuel-prices-history.csv` holds 5,583 rows at this release, one row per reading.
+`fuel-prices-history.csv` holds 6,353 rows at this release, one row per reading. `dataset_stats.py` computes every number on this page from that file, and `python3 dataset_stats.py --check` fails if the README and the file disagree.
 
 | Column | Meaning |
 | --- | --- |
@@ -27,10 +27,10 @@ across fuels. Petrol and diesel are per litre.
 
 | Fuel | Unit | Cities | Rows | First reading | Last reading |
 | --- | --- | --- | --- | --- | --- |
-| petrol | litre | 100 | 2,234 | 2026-11-27 | 2026-12-23 |
-| diesel | litre | 100 | 2,316 | 2026-11-27 | 2026-12-23 |
-| cng | kg | 33 | 33 | 2026-05-27 | 2026-12-21 |
-| lpg | 14.2 kg cylinder | 100 | 1,000 | 2026-12-11 | 2026-12-21 |
+| petrol | litre | 107 | 2,616 | 2026-07-22 | 2026-12-28 |
+| diesel | litre | 107 | 2,698 | 2026-07-22 | 2026-12-28 |
+| cng | kg | 33 | 33 | 2026-05-27 | 2026-12-19 |
+| lpg | 14.2 kg cylinder | 106 | 1,006 | 2026-12-11 | 2026-12-28 |
 
 **A missing day means the capture did not run, not that the price stayed the same.** There is no row
 for a day we did not read, and nothing in this file is filled in, interpolated or carried forward.
@@ -81,8 +81,8 @@ build uses, trimmed to the fields the CSV needs. Only the Python standard librar
 If you use it, this is the sentence to use:
 
 ```
-FuelRate, "Indian city fuel prices, 27 May 2026 to 23 December 2026" (dataset),
-https://fuelrate.in/data/, accessed 24 December 2026.
+FuelRate, "Indian city fuel prices, 27 May 2026 to 28 December 2026" (dataset),
+https://fuelrate.in/data/, accessed 29 December 2026.
 ```
 
 For a table or a chart credit:
