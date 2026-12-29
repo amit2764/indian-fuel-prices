@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite the concept DOI below. It always resolves to the latest version; version DOIs change with every refresh."
+title: "FuelRate India fuel price record: daily petrol, diesel, CNG and LPG readings for Indian cities"
+type: dataset
+authors:
+  - family-names: Kaushal
+    given-names: Amit
+doi: 10.5281/zenodo.25616873
+url: "https://fuelrate.in/data/"
+license-url: "https://fuelrate.in/licence/"
+date-released: 2026-12-28
+abstract: "Daily retail fuel prices for Indian cities: petrol, diesel, CNG and LPG, one row per city, fuel and reading date, with the source and the date each figure was read. The price figures remain their publishers'; the compilation is FuelRate's."
+references:
+  - type: dataset
+    title: "Retail petrol and diesel prices in four Indian metro cities, daily, 16 June 2017 to 23 December 2026"
+    authors:
+      - family-names: Kaushal
+        given-names: Amit
+    doi: 10.5281/zenodo.25574930
