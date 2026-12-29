@@ -1,0 +1,16 @@
+name: dataset stats
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: README agrees with the CSV
+        run: python3 dataset_stats.py --check
