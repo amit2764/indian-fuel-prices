@@ -1,20 +1,20 @@
 # Indian city fuel prices
 
-Daily retail fuel prices for 107 Indian cities: petrol, diesel, CNG and LPG, one row per city, fuel and day.
+Daily retail fuel prices for 120 Indian cities and towns: 107 with petrol and diesel, 13 with CNG only. One row per city, fuel and day, for petrol, diesel, CNG and LPG.
 
 This is the dataset behind [fuelrate.in/data](https://fuelrate.in/data/), where the same figures are also
 published as a web table.
 
 The same record is published on three surfaces, refreshed together: this repository, the Zenodo deposit
 (concept DOI **10.5281/zenodo.25616873**), and the Hugging Face dataset. As of this commit all three hold
-6,998 rows covering 27 May 2026 to 31 December 2026. If the row count or the end date here ever disagrees
+7,011 rows covering 27 May 2026 to 31 December 2026, across 120 places: 107 cities with petrol and diesel, plus 13 smaller towns that carry CNG only. If the row count or the end date here ever disagrees
 with the Zenodo description, this file is the stale one; run `python3 dataset_stats.py --check` to see which
 numbers no longer match. It is refreshed when there are new readings to carry, not on a fixed calendar. The CSV in this repository is written by `build_dataset.py` from
 `cities.json`; `python3 build_dataset.py --check` fails if the file and the script ever disagree.
 
 ## The file
 
-`fuel-prices-history.csv` holds 6,998 rows at this release, one row per reading. `dataset_stats.py` computes every number on this page from that file, and `python3 dataset_stats.py --check` fails if the README and the file disagree.
+`fuel-prices-history.csv` holds 7,011 rows at this release, one row per reading. `dataset_stats.py` computes every number on this page from that file, and `python3 dataset_stats.py --check` fails if the README and the file disagree.
 
 | Column | Meaning |
 | --- | --- |
@@ -35,7 +35,7 @@ across fuels. Petrol and diesel are per litre.
 | --- | --- | --- | --- | --- | --- |
 | petrol | litre | 107 | 2,938 | 2026-07-22 | 2026-12-31 |
 | diesel | litre | 107 | 3,020 | 2026-07-22 | 2026-12-31 |
-| cng | kg | 34 | 34 | 2026-05-27 | 2026-12-19 |
+| cng | kg | 47 | 47 | 2026-05-27 | 2026-12-19 |
 | lpg | 14.2 kg cylinder | 106 | 1,006 | 2026-12-11 | 2026-12-28 |
 
 **A missing day means the capture did not run, not that the price stayed the same.** There is no row
