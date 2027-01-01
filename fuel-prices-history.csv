@@ -9,6 +9,7 @@ date,city,state,fuel,price_inr,unit,source
 2026-07-30,Amaravati,Andhra Pradesh,petrol,117.51,litre,Goodreturns city pages
 2026-07-31,Amaravati,Andhra Pradesh,petrol,117.51,litre,Goodreturns city pages
 2026-08-02,Amaravati,Andhra Pradesh,petrol,117.51,litre,Goodreturns city pages
+2026-08-03,Amaravati,Andhra Pradesh,petrol,117.51,litre,Goodreturns city pages
 2026-11-27,Agra,Uttar Pradesh,petrol,101.66,litre,Goodreturns city pages
 2026-11-27,Aurangabad,Maharashtra,petrol,112.08,litre,Goodreturns city pages
 2026-11-27,Bhubaneswar,Odisha,petrol,108.97,litre,Goodreturns city pages
@@ -2586,14 +2587,14 @@ date,city,state,fuel,price_inr,unit,source
 2026-12-28,Nizamabad,Telangana,petrol,117.07,litre,Goodreturns city pages
 2026-12-28,Noida,Uttar Pradesh,petrol,101.96,litre,Goodreturns city pages
 2026-12-28,Panaji,Goa,petrol,104.00,litre,Goodreturns city pages
-2026-12-28,Panipat,Haryana,petrol,102.52,litre,Goodreturns city pages
+2026-12-28,Panipat,Haryana,petrol,102.23,litre,Goodreturns city pages
 2026-12-28,Patiala,Punjab,petrol,105.69,litre,Goodreturns city pages
 2026-12-28,Patna,Bihar,petrol,113.37,litre,Goodreturns city pages
 2026-12-28,Port Blair,Andaman and Nicobar Islands,petrol,88.66,litre,Goodreturns city pages
 2026-12-28,Prayagraj,Uttar Pradesh,petrol,101.96,litre,Goodreturns city pages
 2026-12-28,Puducherry,Puducherry,petrol,103.58,litre,Goodreturns city pages
 2026-12-28,Pune,Maharashtra,petrol,111.90,litre,Goodreturns city pages
-2026-12-28,Raipur,Chhattisgarh,petrol,108.06,litre,Goodreturns city pages
+2026-12-28,Raipur,Chhattisgarh,petrol,109.73,litre,Goodreturns city pages
 2026-12-28,Rajkot,Gujarat,petrol,101.59,litre,Goodreturns city pages
 2026-12-28,Ranchi,Jharkhand,petrol,106.19,litre,Goodreturns city pages
 2026-12-28,Ratlam,Madhya Pradesh,petrol,114.41,litre,Goodreturns city pages
@@ -2615,6 +2616,327 @@ date,city,state,fuel,price_inr,unit,source
 2026-12-28,Vijayawada,Andhra Pradesh,petrol,117.25,litre,Goodreturns city pages
 2026-12-28,Visakhapatnam,Andhra Pradesh,petrol,116.39,litre,Goodreturns city pages
 2026-12-28,Warangal,Telangana,petrol,115.71,litre,Goodreturns city pages
+2026-12-29,Agartala,Tripura,petrol,104.96,litre,Goodreturns city pages
+2026-12-29,Agra,Uttar Pradesh,petrol,101.66,litre,Goodreturns city pages
+2026-12-29,Ahmedabad,Gujarat,petrol,102.15,litre,Goodreturns city pages
+2026-12-29,Aizawl,Mizoram,petrol,106.54,litre,Goodreturns city pages
+2026-12-29,Ajmer,Rajasthan,petrol,112.31,litre,Goodreturns city pages
+2026-12-29,Aligarh,Uttar Pradesh,petrol,101.92,litre,Goodreturns city pages
+2026-12-29,Amaravati,Andhra Pradesh,petrol,117.51,litre,Goodreturns city pages
+2026-12-29,Amravati,Maharashtra,petrol,111.97,litre,Goodreturns city pages
+2026-12-29,Amritsar,Punjab,petrol,105.56,litre,Goodreturns city pages
+2026-12-29,Aurangabad,Maharashtra,petrol,112.08,litre,Goodreturns city pages
+2026-12-29,Bareilly,Uttar Pradesh,petrol,101.78,litre,Goodreturns city pages
+2026-12-29,Begusarai,Bihar,petrol,113.94,litre,Goodreturns city pages
+2026-12-29,Belagavi,Karnataka,petrol,110.71,litre,Goodreturns city pages
+2026-12-29,Bengaluru,Karnataka,petrol,111.68,litre,Goodreturns city pages
+2026-12-29,Bhagalpur,Bihar,petrol,114.37,litre,Goodreturns city pages
+2026-12-29,Bhavnagar,Gujarat,petrol,103.41,litre,Goodreturns city pages
+2026-12-29,Bhilwara,Rajasthan,petrol,113.66,litre,Goodreturns city pages
+2026-12-29,Bhopal,Madhya Pradesh,petrol,114.36,litre,Goodreturns city pages
+2026-12-29,Bhubaneswar,Odisha,petrol,108.97,litre,Goodreturns city pages
+2026-12-29,Bikaner,Rajasthan,petrol,114.15,litre,Goodreturns city pages
+2026-12-29,Bokaro,Jharkhand,petrol,105.72,litre,Goodreturns city pages
+2026-12-29,Chandigarh,Chandigarh,petrol,101.54,litre,Goodreturns city pages
+2026-12-29,Chennai,Tamil Nadu,petrol,107.77,litre,Goodreturns city pages
+2026-12-29,Coimbatore,Tamil Nadu,petrol,108.63,litre,Goodreturns city pages
+2026-12-29,Cuttack,Odisha,petrol,109.20,litre,Goodreturns city pages
+2026-12-29,Daman,Dadra and Nagar Haveli and Daman and Diu,petrol,99.44,litre,Goodreturns city pages
+2026-12-29,Dehradun,Uttarakhand,petrol,99.54,litre,Goodreturns city pages
+2026-12-29,Delhi,Delhi,petrol,102.12,litre,Goodreturns city pages
+2026-12-29,Dewas,Madhya Pradesh,petrol,114.58,litre,Goodreturns city pages
+2026-12-29,Dhanbad,Jharkhand,petrol,105.66,litre,Goodreturns city pages
+2026-12-29,Dibrugarh,Assam,petrol,107.77,litre,Goodreturns city pages
+2026-12-29,Dimapur,Nagaland,petrol,103.67,litre,Goodreturns city pages
+2026-12-29,Faridabad,Haryana,petrol,103.35,litre,Goodreturns city pages
+2026-12-29,Gandhinagar,Gujarat,petrol,102.04,litre,Goodreturns city pages
+2026-12-29,Gangtok,Sikkim,petrol,110.80,litre,Goodreturns city pages
+2026-12-29,Gaya,Bihar,petrol,114.31,litre,Goodreturns city pages
+2026-12-29,Ghaziabad,Uttar Pradesh,petrol,101.88,litre,Goodreturns city pages
+2026-12-29,Gurugram,Haryana,petrol,102.97,litre,Goodreturns city pages
+2026-12-29,Guwahati,Assam,petrol,105.73,litre,Goodreturns city pages
+2026-12-29,Gwalior,Madhya Pradesh,petrol,114.48,litre,Goodreturns city pages
+2026-12-29,Hisar,Haryana,petrol,103.78,litre,Goodreturns city pages
+2026-12-29,Howrah,West Bengal,petrol,113.50,litre,Goodreturns city pages
+2026-12-29,Hyderabad,Telangana,petrol,116.15,litre,Goodreturns city pages
+2026-12-29,Imphal,Manipur,petrol,106.90,litre,Goodreturns city pages
+2026-12-29,Indore,Madhya Pradesh,petrol,114.58,litre,Goodreturns city pages
+2026-12-29,Itanagar,Arunachal Pradesh,petrol,97.96,litre,Goodreturns city pages
+2026-12-29,Jabalpur,Madhya Pradesh,petrol,116.17,litre,Goodreturns city pages
+2026-12-29,Jaipur,Rajasthan,petrol,113.19,litre,Goodreturns city pages
+2026-12-29,Jalandhar,Punjab,petrol,104.82,litre,Goodreturns city pages
+2026-12-29,Jammu,Jammu and Kashmir,petrol,104.13,litre,Goodreturns city pages
+2026-12-29,Jamnagar,Gujarat,petrol,102.31,litre,Goodreturns city pages
+2026-12-29,Jodhpur,Rajasthan,petrol,112.49,litre,Goodreturns city pages
+2026-12-29,Junagadh,Gujarat,petrol,102.66,litre,Goodreturns city pages
+2026-12-29,Kanpur,Uttar Pradesh,petrol,101.59,litre,Goodreturns city pages
+2026-12-29,Karnal,Haryana,petrol,102.22,litre,Goodreturns city pages
+2026-12-29,Khammam,Telangana,petrol,115.72,litre,Goodreturns city pages
+2026-12-29,Kochi,Kerala,petrol,113.53,litre,Goodreturns city pages
+2026-12-29,Kohima,Nagaland,petrol,104.90,litre,Goodreturns city pages
+2026-12-29,Kolhapur,Maharashtra,petrol,112.60,litre,Goodreturns city pages
+2026-12-29,Kolkata,West Bengal,petrol,113.51,litre,Goodreturns city pages
+2026-12-29,Kollam,Kerala,petrol,114.80,litre,Goodreturns city pages
+2026-12-29,Kota,Rajasthan,petrol,112.21,litre,Goodreturns city pages
+2026-12-29,Kozhikode,Kerala,petrol,113.79,litre,Goodreturns city pages
+2026-12-29,Leh,Ladakh,petrol,110.01,litre,Goodreturns city pages
+2026-12-29,Lucknow,Uttar Pradesh,petrol,102.23,litre,Goodreturns city pages
+2026-12-29,Ludhiana,Punjab,petrol,105.79,litre,Goodreturns city pages
+2026-12-29,Madurai,Tamil Nadu,petrol,108.50,litre,Goodreturns city pages
+2026-12-29,Meerut,Uttar Pradesh,petrol,101.99,litre,Goodreturns city pages
+2026-12-29,Moradabad,Uttar Pradesh,petrol,102.11,litre,Goodreturns city pages
+2026-12-29,Mumbai,Maharashtra,petrol,111.21,litre,Goodreturns city pages
+2026-12-29,Muzaffarpur,Bihar,petrol,114.10,litre,Goodreturns city pages
+2026-12-29,Mysuru,Karnataka,petrol,110.44,litre,Goodreturns city pages
+2026-12-29,Nagpur,Maharashtra,petrol,111.72,litre,Goodreturns city pages
+2026-12-29,Nanded,Maharashtra,petrol,113.18,litre,Goodreturns city pages
+2026-12-29,Nashik,Maharashtra,petrol,112.24,litre,Goodreturns city pages
+2026-12-29,Nizamabad,Telangana,petrol,117.07,litre,Goodreturns city pages
+2026-12-29,Noida,Uttar Pradesh,petrol,101.96,litre,Goodreturns city pages
+2026-12-29,Panaji,Goa,petrol,104.00,litre,Goodreturns city pages
+2026-12-29,Panipat,Haryana,petrol,102.52,litre,Goodreturns city pages
+2026-12-29,Patiala,Punjab,petrol,105.69,litre,Goodreturns city pages
+2026-12-29,Patna,Bihar,petrol,113.37,litre,Goodreturns city pages
+2026-12-29,Port Blair,Andaman and Nicobar Islands,petrol,88.66,litre,Goodreturns city pages
+2026-12-29,Prayagraj,Uttar Pradesh,petrol,101.96,litre,Goodreturns city pages
+2026-12-29,Puducherry,Puducherry,petrol,103.58,litre,Goodreturns city pages
+2026-12-29,Pune,Maharashtra,petrol,111.90,litre,Goodreturns city pages
+2026-12-29,Raipur,Chhattisgarh,petrol,108.06,litre,Goodreturns city pages
+2026-12-29,Rajkot,Gujarat,petrol,101.59,litre,Goodreturns city pages
+2026-12-29,Ranchi,Jharkhand,petrol,106.19,litre,Goodreturns city pages
+2026-12-29,Ratlam,Madhya Pradesh,petrol,114.41,litre,Goodreturns city pages
+2026-12-29,Rohtak,Haryana,petrol,103.11,litre,Goodreturns city pages
+2026-12-29,Salem,Tamil Nadu,petrol,108.60,litre,Goodreturns city pages
+2026-12-29,Shillong,Meghalaya,petrol,102.64,litre,Goodreturns city pages
+2026-12-29,Shimla,Himachal Pradesh,petrol,103.15,litre,Goodreturns city pages
+2026-12-29,Solapur,Maharashtra,petrol,111.85,litre,Goodreturns city pages
+2026-12-29,Srinagar,Jammu and Kashmir,petrol,108.41,litre,Goodreturns city pages
+2026-12-29,Surat,Gujarat,petrol,101.82,litre,Goodreturns city pages
+2026-12-29,Thane,Maharashtra,petrol,111.31,litre,Goodreturns city pages
+2026-12-29,Thiruvananthapuram,Kerala,petrol,115.49,litre,Goodreturns city pages
+2026-12-29,Tirunelveli,Tamil Nadu,petrol,108.67,litre,Goodreturns city pages
+2026-12-29,Udaipur,Rajasthan,petrol,113.37,litre,Goodreturns city pages
+2026-12-29,Ujjain,Madhya Pradesh,petrol,114.99,litre,Goodreturns city pages
+2026-12-29,Vadodara,Gujarat,petrol,101.46,litre,Goodreturns city pages
+2026-12-29,Varanasi,Uttar Pradesh,petrol,102.51,litre,Goodreturns city pages
+2026-12-29,Vellore,Tamil Nadu,petrol,108.45,litre,Goodreturns city pages
+2026-12-29,Vijayawada,Andhra Pradesh,petrol,117.25,litre,Goodreturns city pages
+2026-12-29,Visakhapatnam,Andhra Pradesh,petrol,116.39,litre,Goodreturns city pages
+2026-12-29,Warangal,Telangana,petrol,115.71,litre,Goodreturns city pages
+2026-12-30,Agartala,Tripura,petrol,104.96,litre,Goodreturns city pages
+2026-12-30,Agra,Uttar Pradesh,petrol,101.66,litre,Goodreturns city pages
+2026-12-30,Ahmedabad,Gujarat,petrol,102.15,litre,Goodreturns city pages
+2026-12-30,Aizawl,Mizoram,petrol,106.54,litre,Goodreturns city pages
+2026-12-30,Ajmer,Rajasthan,petrol,112.31,litre,Goodreturns city pages
+2026-12-30,Aligarh,Uttar Pradesh,petrol,101.92,litre,Goodreturns city pages
+2026-12-30,Amaravati,Andhra Pradesh,petrol,117.51,litre,Goodreturns city pages
+2026-12-30,Amravati,Maharashtra,petrol,111.97,litre,Goodreturns city pages
+2026-12-30,Amritsar,Punjab,petrol,105.56,litre,Goodreturns city pages
+2026-12-30,Aurangabad,Maharashtra,petrol,112.08,litre,Goodreturns city pages
+2026-12-30,Bareilly,Uttar Pradesh,petrol,101.78,litre,Goodreturns city pages
+2026-12-30,Begusarai,Bihar,petrol,113.94,litre,Goodreturns city pages
+2026-12-30,Belagavi,Karnataka,petrol,110.71,litre,Goodreturns city pages
+2026-12-30,Bengaluru,Karnataka,petrol,111.68,litre,Goodreturns city pages
+2026-12-30,Bhagalpur,Bihar,petrol,114.37,litre,Goodreturns city pages
+2026-12-30,Bhavnagar,Gujarat,petrol,103.41,litre,Goodreturns city pages
+2026-12-30,Bhilwara,Rajasthan,petrol,113.66,litre,Goodreturns city pages
+2026-12-30,Bhopal,Madhya Pradesh,petrol,114.36,litre,Goodreturns city pages
+2026-12-30,Bhubaneswar,Odisha,petrol,108.97,litre,Goodreturns city pages
+2026-12-30,Bikaner,Rajasthan,petrol,114.15,litre,Goodreturns city pages
+2026-12-30,Bokaro,Jharkhand,petrol,105.72,litre,Goodreturns city pages
+2026-12-30,Chandigarh,Chandigarh,petrol,101.54,litre,Goodreturns city pages
+2026-12-30,Chennai,Tamil Nadu,petrol,107.77,litre,Goodreturns city pages
+2026-12-30,Coimbatore,Tamil Nadu,petrol,108.63,litre,Goodreturns city pages
+2026-12-30,Cuttack,Odisha,petrol,109.20,litre,Goodreturns city pages
+2026-12-30,Daman,Dadra and Nagar Haveli and Daman and Diu,petrol,99.44,litre,Goodreturns city pages
+2026-12-30,Dehradun,Uttarakhand,petrol,99.54,litre,Goodreturns city pages
+2026-12-30,Delhi,Delhi,petrol,102.12,litre,Goodreturns city pages
+2026-12-30,Dewas,Madhya Pradesh,petrol,114.58,litre,Goodreturns city pages
+2026-12-30,Dhanbad,Jharkhand,petrol,105.66,litre,Goodreturns city pages
+2026-12-30,Dibrugarh,Assam,petrol,107.77,litre,Goodreturns city pages
+2026-12-30,Dimapur,Nagaland,petrol,103.67,litre,Goodreturns city pages
+2026-12-30,Faridabad,Haryana,petrol,103.35,litre,Goodreturns city pages
+2026-12-30,Gandhinagar,Gujarat,petrol,102.04,litre,Goodreturns city pages
+2026-12-30,Gangtok,Sikkim,petrol,110.80,litre,Goodreturns city pages
+2026-12-30,Gaya,Bihar,petrol,114.31,litre,Goodreturns city pages
+2026-12-30,Ghaziabad,Uttar Pradesh,petrol,101.88,litre,Goodreturns city pages
+2026-12-30,Gurugram,Haryana,petrol,102.97,litre,Goodreturns city pages
+2026-12-30,Guwahati,Assam,petrol,105.73,litre,Goodreturns city pages
+2026-12-30,Gwalior,Madhya Pradesh,petrol,114.48,litre,Goodreturns city pages
+2026-12-30,Hisar,Haryana,petrol,103.78,litre,Goodreturns city pages
+2026-12-30,Howrah,West Bengal,petrol,113.50,litre,Goodreturns city pages
+2026-12-30,Hyderabad,Telangana,petrol,116.15,litre,Goodreturns city pages
+2026-12-30,Imphal,Manipur,petrol,106.90,litre,Goodreturns city pages
+2026-12-30,Indore,Madhya Pradesh,petrol,114.58,litre,Goodreturns city pages
+2026-12-30,Itanagar,Arunachal Pradesh,petrol,97.96,litre,Goodreturns city pages
+2026-12-30,Jabalpur,Madhya Pradesh,petrol,116.17,litre,Goodreturns city pages
+2026-12-30,Jaipur,Rajasthan,petrol,113.19,litre,Goodreturns city pages
+2026-12-30,Jalandhar,Punjab,petrol,104.82,litre,Goodreturns city pages
+2026-12-30,Jammu,Jammu and Kashmir,petrol,104.13,litre,Goodreturns city pages
+2026-12-30,Jamnagar,Gujarat,petrol,102.31,litre,Goodreturns city pages
+2026-12-30,Jodhpur,Rajasthan,petrol,112.49,litre,Goodreturns city pages
+2026-12-30,Junagadh,Gujarat,petrol,102.66,litre,Goodreturns city pages
+2026-12-30,Kanpur,Uttar Pradesh,petrol,101.59,litre,Goodreturns city pages
+2026-12-30,Karnal,Haryana,petrol,102.22,litre,Goodreturns city pages
+2026-12-30,Khammam,Telangana,petrol,115.72,litre,Goodreturns city pages
+2026-12-30,Kochi,Kerala,petrol,113.53,litre,Goodreturns city pages
+2026-12-30,Kohima,Nagaland,petrol,104.90,litre,Goodreturns city pages
+2026-12-30,Kolhapur,Maharashtra,petrol,112.60,litre,Goodreturns city pages
+2026-12-30,Kolkata,West Bengal,petrol,113.51,litre,Goodreturns city pages
+2026-12-30,Kollam,Kerala,petrol,114.80,litre,Goodreturns city pages
+2026-12-30,Kota,Rajasthan,petrol,112.21,litre,Goodreturns city pages
+2026-12-30,Kozhikode,Kerala,petrol,113.79,litre,Goodreturns city pages
+2026-12-30,Leh,Ladakh,petrol,110.01,litre,Goodreturns city pages
+2026-12-30,Lucknow,Uttar Pradesh,petrol,102.23,litre,Goodreturns city pages
+2026-12-30,Ludhiana,Punjab,petrol,105.79,litre,Goodreturns city pages
+2026-12-30,Madurai,Tamil Nadu,petrol,108.50,litre,Goodreturns city pages
+2026-12-30,Meerut,Uttar Pradesh,petrol,101.99,litre,Goodreturns city pages
+2026-12-30,Moradabad,Uttar Pradesh,petrol,102.11,litre,Goodreturns city pages
+2026-12-30,Mumbai,Maharashtra,petrol,111.21,litre,Goodreturns city pages
+2026-12-30,Muzaffarpur,Bihar,petrol,114.10,litre,Goodreturns city pages
+2026-12-30,Mysuru,Karnataka,petrol,110.44,litre,Goodreturns city pages
+2026-12-30,Nagpur,Maharashtra,petrol,111.72,litre,Goodreturns city pages
+2026-12-30,Nanded,Maharashtra,petrol,113.18,litre,Goodreturns city pages
+2026-12-30,Nashik,Maharashtra,petrol,112.24,litre,Goodreturns city pages
+2026-12-30,Nizamabad,Telangana,petrol,117.07,litre,Goodreturns city pages
+2026-12-30,Noida,Uttar Pradesh,petrol,101.96,litre,Goodreturns city pages
+2026-12-30,Panaji,Goa,petrol,104.00,litre,Goodreturns city pages
+2026-12-30,Panipat,Haryana,petrol,102.52,litre,Goodreturns city pages
+2026-12-30,Patiala,Punjab,petrol,105.69,litre,Goodreturns city pages
+2026-12-30,Patna,Bihar,petrol,113.37,litre,Goodreturns city pages
+2026-12-30,Port Blair,Andaman and Nicobar Islands,petrol,88.66,litre,Goodreturns city pages
+2026-12-30,Prayagraj,Uttar Pradesh,petrol,101.96,litre,Goodreturns city pages
+2026-12-30,Puducherry,Puducherry,petrol,103.58,litre,Goodreturns city pages
+2026-12-30,Pune,Maharashtra,petrol,111.90,litre,Goodreturns city pages
+2026-12-30,Raipur,Chhattisgarh,petrol,108.06,litre,Goodreturns city pages
+2026-12-30,Rajkot,Gujarat,petrol,101.59,litre,Goodreturns city pages
+2026-12-30,Ranchi,Jharkhand,petrol,106.19,litre,Goodreturns city pages
+2026-12-30,Ratlam,Madhya Pradesh,petrol,114.41,litre,Goodreturns city pages
+2026-12-30,Rohtak,Haryana,petrol,103.11,litre,Goodreturns city pages
+2026-12-30,Salem,Tamil Nadu,petrol,108.60,litre,Goodreturns city pages
+2026-12-30,Shillong,Meghalaya,petrol,102.64,litre,Goodreturns city pages
+2026-12-30,Shimla,Himachal Pradesh,petrol,103.15,litre,Goodreturns city pages
+2026-12-30,Solapur,Maharashtra,petrol,111.85,litre,Goodreturns city pages
+2026-12-30,Srinagar,Jammu and Kashmir,petrol,108.41,litre,Goodreturns city pages
+2026-12-30,Surat,Gujarat,petrol,101.82,litre,Goodreturns city pages
+2026-12-30,Thane,Maharashtra,petrol,111.31,litre,Goodreturns city pages
+2026-12-30,Thiruvananthapuram,Kerala,petrol,115.49,litre,Goodreturns city pages
+2026-12-30,Tirunelveli,Tamil Nadu,petrol,108.67,litre,Goodreturns city pages
+2026-12-30,Udaipur,Rajasthan,petrol,113.37,litre,Goodreturns city pages
+2026-12-30,Ujjain,Madhya Pradesh,petrol,114.99,litre,Goodreturns city pages
+2026-12-30,Vadodara,Gujarat,petrol,101.46,litre,Goodreturns city pages
+2026-12-30,Varanasi,Uttar Pradesh,petrol,102.51,litre,Goodreturns city pages
+2026-12-30,Vellore,Tamil Nadu,petrol,108.45,litre,Goodreturns city pages
+2026-12-30,Vijayawada,Andhra Pradesh,petrol,117.25,litre,Goodreturns city pages
+2026-12-30,Visakhapatnam,Andhra Pradesh,petrol,116.39,litre,Goodreturns city pages
+2026-12-30,Warangal,Telangana,petrol,115.71,litre,Goodreturns city pages
+2026-12-31,Agartala,Tripura,petrol,104.96,litre,Goodreturns city pages
+2026-12-31,Agra,Uttar Pradesh,petrol,101.66,litre,Goodreturns city pages
+2026-12-31,Ahmedabad,Gujarat,petrol,102.15,litre,Goodreturns city pages
+2026-12-31,Aizawl,Mizoram,petrol,106.54,litre,Goodreturns city pages
+2026-12-31,Ajmer,Rajasthan,petrol,112.31,litre,Goodreturns city pages
+2026-12-31,Aligarh,Uttar Pradesh,petrol,101.92,litre,Goodreturns city pages
+2026-12-31,Amaravati,Andhra Pradesh,petrol,117.51,litre,Goodreturns city pages
+2026-12-31,Amravati,Maharashtra,petrol,111.97,litre,Goodreturns city pages
+2026-12-31,Amritsar,Punjab,petrol,105.56,litre,Goodreturns city pages
+2026-12-31,Aurangabad,Maharashtra,petrol,112.08,litre,Goodreturns city pages
+2026-12-31,Bareilly,Uttar Pradesh,petrol,101.78,litre,Goodreturns city pages
+2026-12-31,Begusarai,Bihar,petrol,113.94,litre,Goodreturns city pages
+2026-12-31,Belagavi,Karnataka,petrol,110.71,litre,Goodreturns city pages
+2026-12-31,Bengaluru,Karnataka,petrol,110.82,litre,Goodreturns city pages
+2026-12-31,Bhagalpur,Bihar,petrol,114.37,litre,Goodreturns city pages
+2026-12-31,Bhavnagar,Gujarat,petrol,103.41,litre,Goodreturns city pages
+2026-12-31,Bhilwara,Rajasthan,petrol,113.66,litre,Goodreturns city pages
+2026-12-31,Bhopal,Madhya Pradesh,petrol,114.36,litre,Goodreturns city pages
+2026-12-31,Bhubaneswar,Odisha,petrol,108.97,litre,Goodreturns city pages
+2026-12-31,Bikaner,Rajasthan,petrol,114.15,litre,Goodreturns city pages
+2026-12-31,Bokaro,Jharkhand,petrol,105.72,litre,Goodreturns city pages
+2026-12-31,Chandigarh,Chandigarh,petrol,101.54,litre,Goodreturns city pages
+2026-12-31,Chennai,Tamil Nadu,petrol,107.77,litre,Goodreturns city pages
+2026-12-31,Coimbatore,Tamil Nadu,petrol,108.63,litre,Goodreturns city pages
+2026-12-31,Cuttack,Odisha,petrol,109.20,litre,Goodreturns city pages
+2026-12-31,Daman,Dadra and Nagar Haveli and Daman and Diu,petrol,99.44,litre,Goodreturns city pages
+2026-12-31,Dehradun,Uttarakhand,petrol,99.54,litre,Goodreturns city pages
+2026-12-31,Delhi,Delhi,petrol,102.12,litre,Goodreturns city pages
+2026-12-31,Dewas,Madhya Pradesh,petrol,114.58,litre,Goodreturns city pages
+2026-12-31,Dhanbad,Jharkhand,petrol,105.66,litre,Goodreturns city pages
+2026-12-31,Dibrugarh,Assam,petrol,107.77,litre,Goodreturns city pages
+2026-12-31,Dimapur,Nagaland,petrol,103.67,litre,Goodreturns city pages
+2026-12-31,Faridabad,Haryana,petrol,103.35,litre,Goodreturns city pages
+2026-12-31,Gandhinagar,Gujarat,petrol,102.04,litre,Goodreturns city pages
+2026-12-31,Gangtok,Sikkim,petrol,110.80,litre,Goodreturns city pages
+2026-12-31,Gaya,Bihar,petrol,114.31,litre,Goodreturns city pages
+2026-12-31,Ghaziabad,Uttar Pradesh,petrol,101.88,litre,Goodreturns city pages
+2026-12-31,Gurugram,Haryana,petrol,102.97,litre,Goodreturns city pages
+2026-12-31,Guwahati,Assam,petrol,105.73,litre,Goodreturns city pages
+2026-12-31,Gwalior,Madhya Pradesh,petrol,114.48,litre,Goodreturns city pages
+2026-12-31,Hisar,Haryana,petrol,103.78,litre,Goodreturns city pages
+2026-12-31,Howrah,West Bengal,petrol,113.50,litre,Goodreturns city pages
+2026-12-31,Hyderabad,Telangana,petrol,116.15,litre,Goodreturns city pages
+2026-12-31,Imphal,Manipur,petrol,106.90,litre,Goodreturns city pages
+2026-12-31,Indore,Madhya Pradesh,petrol,114.58,litre,Goodreturns city pages
+2026-12-31,Itanagar,Arunachal Pradesh,petrol,97.96,litre,Goodreturns city pages
+2026-12-31,Jabalpur,Madhya Pradesh,petrol,116.17,litre,Goodreturns city pages
+2026-12-31,Jaipur,Rajasthan,petrol,113.19,litre,Goodreturns city pages
+2026-12-31,Jalandhar,Punjab,petrol,104.82,litre,Goodreturns city pages
+2026-12-31,Jammu,Jammu and Kashmir,petrol,104.13,litre,Goodreturns city pages
+2026-12-31,Jamnagar,Gujarat,petrol,102.31,litre,Goodreturns city pages
+2026-12-31,Jodhpur,Rajasthan,petrol,112.49,litre,Goodreturns city pages
+2026-12-31,Junagadh,Gujarat,petrol,102.66,litre,Goodreturns city pages
+2026-12-31,Kanpur,Uttar Pradesh,petrol,101.59,litre,Goodreturns city pages
+2026-12-31,Karnal,Haryana,petrol,102.22,litre,Goodreturns city pages
+2026-12-31,Khammam,Telangana,petrol,115.72,litre,Goodreturns city pages
+2026-12-31,Kochi,Kerala,petrol,113.53,litre,Goodreturns city pages
+2026-12-31,Kohima,Nagaland,petrol,104.90,litre,Goodreturns city pages
+2026-12-31,Kolhapur,Maharashtra,petrol,112.60,litre,Goodreturns city pages
+2026-12-31,Kolkata,West Bengal,petrol,113.51,litre,Goodreturns city pages
+2026-12-31,Kollam,Kerala,petrol,114.80,litre,Goodreturns city pages
+2026-12-31,Kota,Rajasthan,petrol,112.21,litre,Goodreturns city pages
+2026-12-31,Kozhikode,Kerala,petrol,113.79,litre,Goodreturns city pages
+2026-12-31,Leh,Ladakh,petrol,110.01,litre,Goodreturns city pages
+2026-12-31,Lucknow,Uttar Pradesh,petrol,102.23,litre,Goodreturns city pages
+2026-12-31,Ludhiana,Punjab,petrol,105.79,litre,Goodreturns city pages
+2026-12-31,Madurai,Tamil Nadu,petrol,108.50,litre,Goodreturns city pages
+2026-12-31,Meerut,Uttar Pradesh,petrol,101.99,litre,Goodreturns city pages
+2026-12-31,Moradabad,Uttar Pradesh,petrol,102.11,litre,Goodreturns city pages
+2026-12-31,Mumbai,Maharashtra,petrol,111.21,litre,Goodreturns city pages
+2026-12-31,Muzaffarpur,Bihar,petrol,114.10,litre,Goodreturns city pages
+2026-12-31,Mysuru,Karnataka,petrol,110.44,litre,Goodreturns city pages
+2026-12-31,Nagpur,Maharashtra,petrol,111.72,litre,Goodreturns city pages
+2026-12-31,Nanded,Maharashtra,petrol,113.18,litre,Goodreturns city pages
+2026-12-31,Nashik,Maharashtra,petrol,112.24,litre,Goodreturns city pages
+2026-12-31,Nizamabad,Telangana,petrol,117.07,litre,Goodreturns city pages
+2026-12-31,Noida,Uttar Pradesh,petrol,101.96,litre,Goodreturns city pages
+2026-12-31,Panaji,Goa,petrol,104.00,litre,Goodreturns city pages
+2026-12-31,Panipat,Haryana,petrol,102.52,litre,Goodreturns city pages
+2026-12-31,Patiala,Punjab,petrol,105.69,litre,Goodreturns city pages
+2026-12-31,Patna,Bihar,petrol,113.37,litre,Goodreturns city pages
+2026-12-31,Port Blair,Andaman and Nicobar Islands,petrol,88.66,litre,Goodreturns city pages
+2026-12-31,Prayagraj,Uttar Pradesh,petrol,101.96,litre,Goodreturns city pages
+2026-12-31,Puducherry,Puducherry,petrol,103.58,litre,Goodreturns city pages
+2026-12-31,Pune,Maharashtra,petrol,111.90,litre,Goodreturns city pages
+2026-12-31,Raipur,Chhattisgarh,petrol,108.06,litre,Goodreturns city pages
+2026-12-31,Rajkot,Gujarat,petrol,101.59,litre,Goodreturns city pages
+2026-12-31,Ranchi,Jharkhand,petrol,106.19,litre,Goodreturns city pages
+2026-12-31,Ratlam,Madhya Pradesh,petrol,114.41,litre,Goodreturns city pages
+2026-12-31,Rohtak,Haryana,petrol,103.11,litre,Goodreturns city pages
+2026-12-31,Salem,Tamil Nadu,petrol,108.60,litre,Goodreturns city pages
+2026-12-31,Shillong,Meghalaya,petrol,102.64,litre,Goodreturns city pages
+2026-12-31,Shimla,Himachal Pradesh,petrol,103.15,litre,Goodreturns city pages
+2026-12-31,Solapur,Maharashtra,petrol,111.85,litre,Goodreturns city pages
+2026-12-31,Srinagar,Jammu and Kashmir,petrol,108.41,litre,Goodreturns city pages
+2026-12-31,Surat,Gujarat,petrol,101.82,litre,Goodreturns city pages
+2026-12-31,Thane,Maharashtra,petrol,111.31,litre,Goodreturns city pages
+2026-12-31,Thiruvananthapuram,Kerala,petrol,115.49,litre,Goodreturns city pages
+2026-12-31,Tirunelveli,Tamil Nadu,petrol,108.67,litre,Goodreturns city pages
+2026-12-31,Udaipur,Rajasthan,petrol,113.37,litre,Goodreturns city pages
+2026-12-31,Ujjain,Madhya Pradesh,petrol,114.99,litre,Goodreturns city pages
+2026-12-31,Vadodara,Gujarat,petrol,101.46,litre,Goodreturns city pages
+2026-12-31,Varanasi,Uttar Pradesh,petrol,102.51,litre,Goodreturns city pages
+2026-12-31,Vellore,Tamil Nadu,petrol,108.45,litre,Goodreturns city pages
+2026-12-31,Vijayawada,Andhra Pradesh,petrol,117.25,litre,Goodreturns city pages
+2026-12-31,Visakhapatnam,Andhra Pradesh,petrol,116.39,litre,Goodreturns city pages
+2026-12-31,Warangal,Telangana,petrol,115.71,litre,Goodreturns city pages
 2026-07-22,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
 2026-07-23,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
 2026-07-24,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
@@ -2625,6 +2947,7 @@ date,city,state,fuel,price_inr,unit,source
 2026-07-30,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
 2026-07-31,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
 2026-08-02,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
+2026-08-03,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
 2026-11-27,Agra,Uttar Pradesh,diesel,95.14,litre,Goodreturns city pages
 2026-11-27,Bhubaneswar,Odisha,diesel,100.68,litre,Goodreturns city pages
 2026-11-27,Dehradun,Uttarakhand,diesel,95.05,litre,Goodreturns city pages
@@ -5284,14 +5607,14 @@ date,city,state,fuel,price_inr,unit,source
 2026-12-28,Nizamabad,Telangana,diesel,105.22,litre,Goodreturns city pages
 2026-12-28,Noida,Uttar Pradesh,diesel,95.44,litre,Goodreturns city pages
 2026-12-28,Panaji,Goa,diesel,95.88,litre,Goodreturns city pages
-2026-12-28,Panipat,Haryana,diesel,95.18,litre,Goodreturns city pages
+2026-12-28,Panipat,Haryana,diesel,94.89,litre,Goodreturns city pages
 2026-12-28,Patiala,Punjab,diesel,95.59,litre,Goodreturns city pages
 2026-12-28,Patna,Bihar,diesel,99.36,litre,Goodreturns city pages
 2026-12-28,Port Blair,Andaman and Nicobar Islands,diesel,84.56,litre,Goodreturns city pages
 2026-12-28,Prayagraj,Uttar Pradesh,diesel,95.46,litre,Goodreturns city pages
 2026-12-28,Puducherry,Puducherry,diesel,93.79,litre,Goodreturns city pages
 2026-12-28,Pune,Maharashtra,diesel,98.55,litre,Goodreturns city pages
-2026-12-28,Raipur,Chhattisgarh,diesel,101.32,litre,Goodreturns city pages
+2026-12-28,Raipur,Chhattisgarh,diesel,103.00,litre,Goodreturns city pages
 2026-12-28,Rajkot,Gujarat,diesel,97.72,litre,Goodreturns city pages
 2026-12-28,Ranchi,Jharkhand,diesel,101.31,litre,Goodreturns city pages
 2026-12-28,Ratlam,Madhya Pradesh,diesel,99.54,litre,Goodreturns city pages
@@ -5313,6 +5636,327 @@ date,city,state,fuel,price_inr,unit,source
 2026-12-28,Vijayawada,Andhra Pradesh,diesel,104.96,litre,Goodreturns city pages
 2026-12-28,Visakhapatnam,Andhra Pradesh,diesel,104.11,litre,Goodreturns city pages
 2026-12-28,Warangal,Telangana,diesel,103.82,litre,Goodreturns city pages
+2026-12-29,Agartala,Tripura,diesel,93.85,litre,Goodreturns city pages
+2026-12-29,Agra,Uttar Pradesh,diesel,95.14,litre,Goodreturns city pages
+2026-12-29,Ahmedabad,Gujarat,diesel,98.27,litre,Goodreturns city pages
+2026-12-29,Aizawl,Mizoram,diesel,95.16,litre,Goodreturns city pages
+2026-12-29,Ajmer,Rajasthan,diesel,97.46,litre,Goodreturns city pages
+2026-12-29,Aligarh,Uttar Pradesh,diesel,95.38,litre,Goodreturns city pages
+2026-12-29,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
+2026-12-29,Amravati,Maharashtra,diesel,98.64,litre,Goodreturns city pages
+2026-12-29,Amritsar,Punjab,diesel,95.47,litre,Goodreturns city pages
+2026-12-29,Aurangabad,Maharashtra,diesel,98.72,litre,Goodreturns city pages
+2026-12-29,Bareilly,Uttar Pradesh,diesel,95.27,litre,Goodreturns city pages
+2026-12-29,Begusarai,Bihar,diesel,99.90,litre,Goodreturns city pages
+2026-12-29,Belagavi,Karnataka,diesel,98.67,litre,Goodreturns city pages
+2026-12-29,Bengaluru,Karnataka,diesel,99.56,litre,Goodreturns city pages
+2026-12-29,Bhagalpur,Bihar,diesel,100.30,litre,Goodreturns city pages
+2026-12-29,Bhavnagar,Gujarat,diesel,99.53,litre,Goodreturns city pages
+2026-12-29,Bhilwara,Rajasthan,diesel,98.66,litre,Goodreturns city pages
+2026-12-29,Bhopal,Madhya Pradesh,diesel,99.48,litre,Goodreturns city pages
+2026-12-29,Bhubaneswar,Odisha,diesel,100.68,litre,Goodreturns city pages
+2026-12-29,Bikaner,Rajasthan,diesel,99.29,litre,Goodreturns city pages
+2026-12-29,Bokaro,Jharkhand,diesel,100.86,litre,Goodreturns city pages
+2026-12-29,Chandigarh,Chandigarh,diesel,89.47,litre,Goodreturns city pages
+2026-12-29,Chennai,Tamil Nadu,diesel,99.55,litre,Goodreturns city pages
+2026-12-29,Coimbatore,Tamil Nadu,diesel,100.45,litre,Goodreturns city pages
+2026-12-29,Cuttack,Odisha,diesel,100.90,litre,Goodreturns city pages
+2026-12-29,Daman,Dadra and Nagar Haveli and Daman and Diu,diesel,95.33,litre,Goodreturns city pages
+2026-12-29,Dehradun,Uttarakhand,diesel,95.05,litre,Goodreturns city pages
+2026-12-29,Delhi,Delhi,diesel,95.20,litre,Goodreturns city pages
+2026-12-29,Dewas,Madhya Pradesh,diesel,99.71,litre,Goodreturns city pages
+2026-12-29,Dhanbad,Jharkhand,diesel,100.86,litre,Goodreturns city pages
+2026-12-29,Dibrugarh,Assam,diesel,99.16,litre,Goodreturns city pages
+2026-12-29,Dimapur,Nagaland,diesel,95.21,litre,Goodreturns city pages
+2026-12-29,Faridabad,Haryana,diesel,96.01,litre,Goodreturns city pages
+2026-12-29,Gandhinagar,Gujarat,diesel,98.15,litre,Goodreturns city pages
+2026-12-29,Gangtok,Sikkim,diesel,97.70,litre,Goodreturns city pages
+2026-12-29,Gaya,Bihar,diesel,100.26,litre,Goodreturns city pages
+2026-12-29,Ghaziabad,Uttar Pradesh,diesel,95.36,litre,Goodreturns city pages
+2026-12-29,Gurugram,Haryana,diesel,95.64,litre,Goodreturns city pages
+2026-12-29,Guwahati,Assam,diesel,97.23,litre,Goodreturns city pages
+2026-12-29,Gwalior,Madhya Pradesh,diesel,99.59,litre,Goodreturns city pages
+2026-12-29,Hisar,Haryana,diesel,96.40,litre,Goodreturns city pages
+2026-12-29,Howrah,West Bengal,diesel,99.82,litre,Goodreturns city pages
+2026-12-29,Hyderabad,Telangana,diesel,104.23,litre,Goodreturns city pages
+2026-12-29,Imphal,Manipur,diesel,92.59,litre,Goodreturns city pages
+2026-12-29,Indore,Madhya Pradesh,diesel,99.70,litre,Goodreturns city pages
+2026-12-29,Itanagar,Arunachal Pradesh,diesel,87.32,litre,Goodreturns city pages
+2026-12-29,Jabalpur,Madhya Pradesh,diesel,101.16,litre,Goodreturns city pages
+2026-12-29,Jaipur,Rajasthan,diesel,98.25,litre,Goodreturns city pages
+2026-12-29,Jalandhar,Punjab,diesel,94.76,litre,Goodreturns city pages
+2026-12-29,Jammu,Jammu and Kashmir,diesel,92.81,litre,Goodreturns city pages
+2026-12-29,Jamnagar,Gujarat,diesel,98.43,litre,Goodreturns city pages
+2026-12-29,Jodhpur,Rajasthan,diesel,97.63,litre,Goodreturns city pages
+2026-12-29,Junagadh,Gujarat,diesel,98.78,litre,Goodreturns city pages
+2026-12-29,Kanpur,Uttar Pradesh,diesel,95.06,litre,Goodreturns city pages
+2026-12-29,Karnal,Haryana,diesel,94.89,litre,Goodreturns city pages
+2026-12-29,Khammam,Telangana,diesel,103.82,litre,Goodreturns city pages
+2026-12-29,Kochi,Kerala,diesel,102.45,litre,Goodreturns city pages
+2026-12-29,Kohima,Nagaland,diesel,96.18,litre,Goodreturns city pages
+2026-12-29,Kolhapur,Maharashtra,diesel,99.25,litre,Goodreturns city pages
+2026-12-29,Kolkata,West Bengal,diesel,99.82,litre,Goodreturns city pages
+2026-12-29,Kollam,Kerala,diesel,103.64,litre,Goodreturns city pages
+2026-12-29,Kota,Rajasthan,diesel,97.36,litre,Goodreturns city pages
+2026-12-29,Kozhikode,Kerala,diesel,102.71,litre,Goodreturns city pages
+2026-12-29,Leh,Ladakh,diesel,94.73,litre,Goodreturns city pages
+2026-12-29,Lucknow,Uttar Pradesh,diesel,95.71,litre,Goodreturns city pages
+2026-12-29,Ludhiana,Punjab,diesel,95.69,litre,Goodreturns city pages
+2026-12-29,Madurai,Tamil Nadu,diesel,100.34,litre,Goodreturns city pages
+2026-12-29,Meerut,Uttar Pradesh,diesel,95.46,litre,Goodreturns city pages
+2026-12-29,Moradabad,Uttar Pradesh,diesel,95.59,litre,Goodreturns city pages
+2026-12-29,Mumbai,Maharashtra,diesel,97.83,litre,Goodreturns city pages
+2026-12-29,Muzaffarpur,Bihar,diesel,100.05,litre,Goodreturns city pages
+2026-12-29,Mysuru,Karnataka,diesel,98.39,litre,Goodreturns city pages
+2026-12-29,Nagpur,Maharashtra,diesel,98.38,litre,Goodreturns city pages
+2026-12-29,Nanded,Maharashtra,diesel,99.83,litre,Goodreturns city pages
+2026-12-29,Nashik,Maharashtra,diesel,98.89,litre,Goodreturns city pages
+2026-12-29,Nizamabad,Telangana,diesel,105.22,litre,Goodreturns city pages
+2026-12-29,Noida,Uttar Pradesh,diesel,95.44,litre,Goodreturns city pages
+2026-12-29,Panaji,Goa,diesel,95.88,litre,Goodreturns city pages
+2026-12-29,Panipat,Haryana,diesel,95.18,litre,Goodreturns city pages
+2026-12-29,Patiala,Punjab,diesel,95.59,litre,Goodreturns city pages
+2026-12-29,Patna,Bihar,diesel,99.36,litre,Goodreturns city pages
+2026-12-29,Port Blair,Andaman and Nicobar Islands,diesel,84.56,litre,Goodreturns city pages
+2026-12-29,Prayagraj,Uttar Pradesh,diesel,95.46,litre,Goodreturns city pages
+2026-12-29,Puducherry,Puducherry,diesel,93.79,litre,Goodreturns city pages
+2026-12-29,Pune,Maharashtra,diesel,98.55,litre,Goodreturns city pages
+2026-12-29,Raipur,Chhattisgarh,diesel,101.32,litre,Goodreturns city pages
+2026-12-29,Rajkot,Gujarat,diesel,97.72,litre,Goodreturns city pages
+2026-12-29,Ranchi,Jharkhand,diesel,101.31,litre,Goodreturns city pages
+2026-12-29,Ratlam,Madhya Pradesh,diesel,99.54,litre,Goodreturns city pages
+2026-12-29,Rohtak,Haryana,diesel,95.75,litre,Goodreturns city pages
+2026-12-29,Salem,Tamil Nadu,diesel,100.43,litre,Goodreturns city pages
+2026-12-29,Shillong,Meghalaya,diesel,94.13,litre,Goodreturns city pages
+2026-12-29,Shimla,Himachal Pradesh,diesel,95.28,litre,Goodreturns city pages
+2026-12-29,Solapur,Maharashtra,diesel,98.52,litre,Goodreturns city pages
+2026-12-29,Srinagar,Jammu and Kashmir,diesel,96.42,litre,Goodreturns city pages
+2026-12-29,Surat,Gujarat,diesel,97.95,litre,Goodreturns city pages
+2026-12-29,Thane,Maharashtra,diesel,97.97,litre,Goodreturns city pages
+2026-12-29,Thiruvananthapuram,Kerala,diesel,104.40,litre,Goodreturns city pages
+2026-12-29,Tirunelveli,Tamil Nadu,diesel,100.52,litre,Goodreturns city pages
+2026-12-29,Udaipur,Rajasthan,diesel,98.41,litre,Goodreturns city pages
+2026-12-29,Ujjain,Madhya Pradesh,diesel,100.06,litre,Goodreturns city pages
+2026-12-29,Vadodara,Gujarat,diesel,97.57,litre,Goodreturns city pages
+2026-12-29,Varanasi,Uttar Pradesh,diesel,95.96,litre,Goodreturns city pages
+2026-12-29,Vellore,Tamil Nadu,diesel,100.24,litre,Goodreturns city pages
+2026-12-29,Vijayawada,Andhra Pradesh,diesel,104.96,litre,Goodreturns city pages
+2026-12-29,Visakhapatnam,Andhra Pradesh,diesel,104.11,litre,Goodreturns city pages
+2026-12-29,Warangal,Telangana,diesel,103.82,litre,Goodreturns city pages
+2026-12-30,Agartala,Tripura,diesel,93.85,litre,Goodreturns city pages
+2026-12-30,Agra,Uttar Pradesh,diesel,95.14,litre,Goodreturns city pages
+2026-12-30,Ahmedabad,Gujarat,diesel,98.27,litre,Goodreturns city pages
+2026-12-30,Aizawl,Mizoram,diesel,95.16,litre,Goodreturns city pages
+2026-12-30,Ajmer,Rajasthan,diesel,97.46,litre,Goodreturns city pages
+2026-12-30,Aligarh,Uttar Pradesh,diesel,95.38,litre,Goodreturns city pages
+2026-12-30,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
+2026-12-30,Amravati,Maharashtra,diesel,98.64,litre,Goodreturns city pages
+2026-12-30,Amritsar,Punjab,diesel,95.47,litre,Goodreturns city pages
+2026-12-30,Aurangabad,Maharashtra,diesel,98.72,litre,Goodreturns city pages
+2026-12-30,Bareilly,Uttar Pradesh,diesel,95.27,litre,Goodreturns city pages
+2026-12-30,Begusarai,Bihar,diesel,99.90,litre,Goodreturns city pages
+2026-12-30,Belagavi,Karnataka,diesel,98.67,litre,Goodreturns city pages
+2026-12-30,Bengaluru,Karnataka,diesel,99.56,litre,Goodreturns city pages
+2026-12-30,Bhagalpur,Bihar,diesel,100.30,litre,Goodreturns city pages
+2026-12-30,Bhavnagar,Gujarat,diesel,99.53,litre,Goodreturns city pages
+2026-12-30,Bhilwara,Rajasthan,diesel,98.66,litre,Goodreturns city pages
+2026-12-30,Bhopal,Madhya Pradesh,diesel,99.48,litre,Goodreturns city pages
+2026-12-30,Bhubaneswar,Odisha,diesel,100.68,litre,Goodreturns city pages
+2026-12-30,Bikaner,Rajasthan,diesel,99.29,litre,Goodreturns city pages
+2026-12-30,Bokaro,Jharkhand,diesel,100.86,litre,Goodreturns city pages
+2026-12-30,Chandigarh,Chandigarh,diesel,89.47,litre,Goodreturns city pages
+2026-12-30,Chennai,Tamil Nadu,diesel,99.55,litre,Goodreturns city pages
+2026-12-30,Coimbatore,Tamil Nadu,diesel,100.45,litre,Goodreturns city pages
+2026-12-30,Cuttack,Odisha,diesel,100.90,litre,Goodreturns city pages
+2026-12-30,Daman,Dadra and Nagar Haveli and Daman and Diu,diesel,95.33,litre,Goodreturns city pages
+2026-12-30,Dehradun,Uttarakhand,diesel,95.05,litre,Goodreturns city pages
+2026-12-30,Delhi,Delhi,diesel,95.20,litre,Goodreturns city pages
+2026-12-30,Dewas,Madhya Pradesh,diesel,99.71,litre,Goodreturns city pages
+2026-12-30,Dhanbad,Jharkhand,diesel,100.86,litre,Goodreturns city pages
+2026-12-30,Dibrugarh,Assam,diesel,99.16,litre,Goodreturns city pages
+2026-12-30,Dimapur,Nagaland,diesel,95.21,litre,Goodreturns city pages
+2026-12-30,Faridabad,Haryana,diesel,96.01,litre,Goodreturns city pages
+2026-12-30,Gandhinagar,Gujarat,diesel,98.15,litre,Goodreturns city pages
+2026-12-30,Gangtok,Sikkim,diesel,97.70,litre,Goodreturns city pages
+2026-12-30,Gaya,Bihar,diesel,100.26,litre,Goodreturns city pages
+2026-12-30,Ghaziabad,Uttar Pradesh,diesel,95.36,litre,Goodreturns city pages
+2026-12-30,Gurugram,Haryana,diesel,95.64,litre,Goodreturns city pages
+2026-12-30,Guwahati,Assam,diesel,97.23,litre,Goodreturns city pages
+2026-12-30,Gwalior,Madhya Pradesh,diesel,99.59,litre,Goodreturns city pages
+2026-12-30,Hisar,Haryana,diesel,96.40,litre,Goodreturns city pages
+2026-12-30,Howrah,West Bengal,diesel,99.82,litre,Goodreturns city pages
+2026-12-30,Hyderabad,Telangana,diesel,104.23,litre,Goodreturns city pages
+2026-12-30,Imphal,Manipur,diesel,92.59,litre,Goodreturns city pages
+2026-12-30,Indore,Madhya Pradesh,diesel,99.70,litre,Goodreturns city pages
+2026-12-30,Itanagar,Arunachal Pradesh,diesel,87.32,litre,Goodreturns city pages
+2026-12-30,Jabalpur,Madhya Pradesh,diesel,101.16,litre,Goodreturns city pages
+2026-12-30,Jaipur,Rajasthan,diesel,98.25,litre,Goodreturns city pages
+2026-12-30,Jalandhar,Punjab,diesel,94.76,litre,Goodreturns city pages
+2026-12-30,Jammu,Jammu and Kashmir,diesel,92.81,litre,Goodreturns city pages
+2026-12-30,Jamnagar,Gujarat,diesel,98.43,litre,Goodreturns city pages
+2026-12-30,Jodhpur,Rajasthan,diesel,97.63,litre,Goodreturns city pages
+2026-12-30,Junagadh,Gujarat,diesel,98.78,litre,Goodreturns city pages
+2026-12-30,Kanpur,Uttar Pradesh,diesel,95.06,litre,Goodreturns city pages
+2026-12-30,Karnal,Haryana,diesel,94.89,litre,Goodreturns city pages
+2026-12-30,Khammam,Telangana,diesel,103.82,litre,Goodreturns city pages
+2026-12-30,Kochi,Kerala,diesel,102.45,litre,Goodreturns city pages
+2026-12-30,Kohima,Nagaland,diesel,96.18,litre,Goodreturns city pages
+2026-12-30,Kolhapur,Maharashtra,diesel,99.25,litre,Goodreturns city pages
+2026-12-30,Kolkata,West Bengal,diesel,99.82,litre,Goodreturns city pages
+2026-12-30,Kollam,Kerala,diesel,103.64,litre,Goodreturns city pages
+2026-12-30,Kota,Rajasthan,diesel,97.36,litre,Goodreturns city pages
+2026-12-30,Kozhikode,Kerala,diesel,102.71,litre,Goodreturns city pages
+2026-12-30,Leh,Ladakh,diesel,94.73,litre,Goodreturns city pages
+2026-12-30,Lucknow,Uttar Pradesh,diesel,95.71,litre,Goodreturns city pages
+2026-12-30,Ludhiana,Punjab,diesel,95.69,litre,Goodreturns city pages
+2026-12-30,Madurai,Tamil Nadu,diesel,100.34,litre,Goodreturns city pages
+2026-12-30,Meerut,Uttar Pradesh,diesel,95.46,litre,Goodreturns city pages
+2026-12-30,Moradabad,Uttar Pradesh,diesel,95.59,litre,Goodreturns city pages
+2026-12-30,Mumbai,Maharashtra,diesel,97.83,litre,Goodreturns city pages
+2026-12-30,Muzaffarpur,Bihar,diesel,100.05,litre,Goodreturns city pages
+2026-12-30,Mysuru,Karnataka,diesel,98.39,litre,Goodreturns city pages
+2026-12-30,Nagpur,Maharashtra,diesel,98.38,litre,Goodreturns city pages
+2026-12-30,Nanded,Maharashtra,diesel,99.83,litre,Goodreturns city pages
+2026-12-30,Nashik,Maharashtra,diesel,98.89,litre,Goodreturns city pages
+2026-12-30,Nizamabad,Telangana,diesel,105.22,litre,Goodreturns city pages
+2026-12-30,Noida,Uttar Pradesh,diesel,95.44,litre,Goodreturns city pages
+2026-12-30,Panaji,Goa,diesel,95.88,litre,Goodreturns city pages
+2026-12-30,Panipat,Haryana,diesel,95.18,litre,Goodreturns city pages
+2026-12-30,Patiala,Punjab,diesel,95.59,litre,Goodreturns city pages
+2026-12-30,Patna,Bihar,diesel,99.36,litre,Goodreturns city pages
+2026-12-30,Port Blair,Andaman and Nicobar Islands,diesel,84.56,litre,Goodreturns city pages
+2026-12-30,Prayagraj,Uttar Pradesh,diesel,95.46,litre,Goodreturns city pages
+2026-12-30,Puducherry,Puducherry,diesel,93.79,litre,Goodreturns city pages
+2026-12-30,Pune,Maharashtra,diesel,98.55,litre,Goodreturns city pages
+2026-12-30,Raipur,Chhattisgarh,diesel,101.32,litre,Goodreturns city pages
+2026-12-30,Rajkot,Gujarat,diesel,97.72,litre,Goodreturns city pages
+2026-12-30,Ranchi,Jharkhand,diesel,101.31,litre,Goodreturns city pages
+2026-12-30,Ratlam,Madhya Pradesh,diesel,99.54,litre,Goodreturns city pages
+2026-12-30,Rohtak,Haryana,diesel,95.75,litre,Goodreturns city pages
+2026-12-30,Salem,Tamil Nadu,diesel,100.43,litre,Goodreturns city pages
+2026-12-30,Shillong,Meghalaya,diesel,94.13,litre,Goodreturns city pages
+2026-12-30,Shimla,Himachal Pradesh,diesel,95.28,litre,Goodreturns city pages
+2026-12-30,Solapur,Maharashtra,diesel,98.52,litre,Goodreturns city pages
+2026-12-30,Srinagar,Jammu and Kashmir,diesel,96.42,litre,Goodreturns city pages
+2026-12-30,Surat,Gujarat,diesel,97.95,litre,Goodreturns city pages
+2026-12-30,Thane,Maharashtra,diesel,97.97,litre,Goodreturns city pages
+2026-12-30,Thiruvananthapuram,Kerala,diesel,104.40,litre,Goodreturns city pages
+2026-12-30,Tirunelveli,Tamil Nadu,diesel,100.52,litre,Goodreturns city pages
+2026-12-30,Udaipur,Rajasthan,diesel,98.41,litre,Goodreturns city pages
+2026-12-30,Ujjain,Madhya Pradesh,diesel,100.06,litre,Goodreturns city pages
+2026-12-30,Vadodara,Gujarat,diesel,97.57,litre,Goodreturns city pages
+2026-12-30,Varanasi,Uttar Pradesh,diesel,95.96,litre,Goodreturns city pages
+2026-12-30,Vellore,Tamil Nadu,diesel,100.24,litre,Goodreturns city pages
+2026-12-30,Vijayawada,Andhra Pradesh,diesel,104.96,litre,Goodreturns city pages
+2026-12-30,Visakhapatnam,Andhra Pradesh,diesel,104.11,litre,Goodreturns city pages
+2026-12-30,Warangal,Telangana,diesel,103.82,litre,Goodreturns city pages
+2026-12-31,Agartala,Tripura,diesel,93.85,litre,Goodreturns city pages
+2026-12-31,Agra,Uttar Pradesh,diesel,95.14,litre,Goodreturns city pages
+2026-12-31,Ahmedabad,Gujarat,diesel,98.27,litre,Goodreturns city pages
+2026-12-31,Aizawl,Mizoram,diesel,95.16,litre,Goodreturns city pages
+2026-12-31,Ajmer,Rajasthan,diesel,97.46,litre,Goodreturns city pages
+2026-12-31,Aligarh,Uttar Pradesh,diesel,95.38,litre,Goodreturns city pages
+2026-12-31,Amaravati,Andhra Pradesh,diesel,105.20,litre,Goodreturns city pages
+2026-12-31,Amravati,Maharashtra,diesel,98.64,litre,Goodreturns city pages
+2026-12-31,Amritsar,Punjab,diesel,95.47,litre,Goodreturns city pages
+2026-12-31,Aurangabad,Maharashtra,diesel,98.72,litre,Goodreturns city pages
+2026-12-31,Bareilly,Uttar Pradesh,diesel,95.27,litre,Goodreturns city pages
+2026-12-31,Begusarai,Bihar,diesel,99.90,litre,Goodreturns city pages
+2026-12-31,Belagavi,Karnataka,diesel,98.67,litre,Goodreturns city pages
+2026-12-31,Bengaluru,Karnataka,diesel,98.77,litre,Goodreturns city pages
+2026-12-31,Bhagalpur,Bihar,diesel,100.30,litre,Goodreturns city pages
+2026-12-31,Bhavnagar,Gujarat,diesel,99.53,litre,Goodreturns city pages
+2026-12-31,Bhilwara,Rajasthan,diesel,98.66,litre,Goodreturns city pages
+2026-12-31,Bhopal,Madhya Pradesh,diesel,99.48,litre,Goodreturns city pages
+2026-12-31,Bhubaneswar,Odisha,diesel,100.68,litre,Goodreturns city pages
+2026-12-31,Bikaner,Rajasthan,diesel,99.29,litre,Goodreturns city pages
+2026-12-31,Bokaro,Jharkhand,diesel,100.86,litre,Goodreturns city pages
+2026-12-31,Chandigarh,Chandigarh,diesel,89.47,litre,Goodreturns city pages
+2026-12-31,Chennai,Tamil Nadu,diesel,99.55,litre,Goodreturns city pages
+2026-12-31,Coimbatore,Tamil Nadu,diesel,100.45,litre,Goodreturns city pages
+2026-12-31,Cuttack,Odisha,diesel,100.90,litre,Goodreturns city pages
+2026-12-31,Daman,Dadra and Nagar Haveli and Daman and Diu,diesel,95.33,litre,Goodreturns city pages
+2026-12-31,Dehradun,Uttarakhand,diesel,95.05,litre,Goodreturns city pages
+2026-12-31,Delhi,Delhi,diesel,95.20,litre,Goodreturns city pages
+2026-12-31,Dewas,Madhya Pradesh,diesel,99.71,litre,Goodreturns city pages
+2026-12-31,Dhanbad,Jharkhand,diesel,100.86,litre,Goodreturns city pages
+2026-12-31,Dibrugarh,Assam,diesel,99.16,litre,Goodreturns city pages
+2026-12-31,Dimapur,Nagaland,diesel,95.21,litre,Goodreturns city pages
+2026-12-31,Faridabad,Haryana,diesel,96.01,litre,Goodreturns city pages
+2026-12-31,Gandhinagar,Gujarat,diesel,98.15,litre,Goodreturns city pages
+2026-12-31,Gangtok,Sikkim,diesel,97.70,litre,Goodreturns city pages
+2026-12-31,Gaya,Bihar,diesel,100.26,litre,Goodreturns city pages
+2026-12-31,Ghaziabad,Uttar Pradesh,diesel,95.36,litre,Goodreturns city pages
+2026-12-31,Gurugram,Haryana,diesel,95.64,litre,Goodreturns city pages
+2026-12-31,Guwahati,Assam,diesel,97.23,litre,Goodreturns city pages
+2026-12-31,Gwalior,Madhya Pradesh,diesel,99.59,litre,Goodreturns city pages
+2026-12-31,Hisar,Haryana,diesel,96.40,litre,Goodreturns city pages
+2026-12-31,Howrah,West Bengal,diesel,99.82,litre,Goodreturns city pages
+2026-12-31,Hyderabad,Telangana,diesel,104.23,litre,Goodreturns city pages
+2026-12-31,Imphal,Manipur,diesel,92.59,litre,Goodreturns city pages
+2026-12-31,Indore,Madhya Pradesh,diesel,99.70,litre,Goodreturns city pages
+2026-12-31,Itanagar,Arunachal Pradesh,diesel,87.32,litre,Goodreturns city pages
+2026-12-31,Jabalpur,Madhya Pradesh,diesel,101.16,litre,Goodreturns city pages
+2026-12-31,Jaipur,Rajasthan,diesel,98.25,litre,Goodreturns city pages
+2026-12-31,Jalandhar,Punjab,diesel,94.76,litre,Goodreturns city pages
+2026-12-31,Jammu,Jammu and Kashmir,diesel,92.81,litre,Goodreturns city pages
+2026-12-31,Jamnagar,Gujarat,diesel,98.43,litre,Goodreturns city pages
+2026-12-31,Jodhpur,Rajasthan,diesel,97.63,litre,Goodreturns city pages
+2026-12-31,Junagadh,Gujarat,diesel,98.78,litre,Goodreturns city pages
+2026-12-31,Kanpur,Uttar Pradesh,diesel,95.06,litre,Goodreturns city pages
+2026-12-31,Karnal,Haryana,diesel,94.89,litre,Goodreturns city pages
+2026-12-31,Khammam,Telangana,diesel,103.82,litre,Goodreturns city pages
+2026-12-31,Kochi,Kerala,diesel,102.45,litre,Goodreturns city pages
+2026-12-31,Kohima,Nagaland,diesel,96.18,litre,Goodreturns city pages
+2026-12-31,Kolhapur,Maharashtra,diesel,99.25,litre,Goodreturns city pages
+2026-12-31,Kolkata,West Bengal,diesel,99.82,litre,Goodreturns city pages
+2026-12-31,Kollam,Kerala,diesel,103.64,litre,Goodreturns city pages
+2026-12-31,Kota,Rajasthan,diesel,97.36,litre,Goodreturns city pages
+2026-12-31,Kozhikode,Kerala,diesel,102.71,litre,Goodreturns city pages
+2026-12-31,Leh,Ladakh,diesel,94.73,litre,Goodreturns city pages
+2026-12-31,Lucknow,Uttar Pradesh,diesel,95.71,litre,Goodreturns city pages
+2026-12-31,Ludhiana,Punjab,diesel,95.69,litre,Goodreturns city pages
+2026-12-31,Madurai,Tamil Nadu,diesel,100.34,litre,Goodreturns city pages
+2026-12-31,Meerut,Uttar Pradesh,diesel,95.46,litre,Goodreturns city pages
+2026-12-31,Moradabad,Uttar Pradesh,diesel,95.59,litre,Goodreturns city pages
+2026-12-31,Mumbai,Maharashtra,diesel,97.83,litre,Goodreturns city pages
+2026-12-31,Muzaffarpur,Bihar,diesel,100.05,litre,Goodreturns city pages
+2026-12-31,Mysuru,Karnataka,diesel,98.39,litre,Goodreturns city pages
+2026-12-31,Nagpur,Maharashtra,diesel,98.38,litre,Goodreturns city pages
+2026-12-31,Nanded,Maharashtra,diesel,99.83,litre,Goodreturns city pages
+2026-12-31,Nashik,Maharashtra,diesel,98.89,litre,Goodreturns city pages
+2026-12-31,Nizamabad,Telangana,diesel,105.17,litre,Goodreturns city pages
+2026-12-31,Noida,Uttar Pradesh,diesel,95.44,litre,Goodreturns city pages
+2026-12-31,Panaji,Goa,diesel,95.88,litre,Goodreturns city pages
+2026-12-31,Panipat,Haryana,diesel,95.18,litre,Goodreturns city pages
+2026-12-31,Patiala,Punjab,diesel,95.59,litre,Goodreturns city pages
+2026-12-31,Patna,Bihar,diesel,99.36,litre,Goodreturns city pages
+2026-12-31,Port Blair,Andaman and Nicobar Islands,diesel,84.56,litre,Goodreturns city pages
+2026-12-31,Prayagraj,Uttar Pradesh,diesel,95.46,litre,Goodreturns city pages
+2026-12-31,Puducherry,Puducherry,diesel,93.79,litre,Goodreturns city pages
+2026-12-31,Pune,Maharashtra,diesel,98.55,litre,Goodreturns city pages
+2026-12-31,Raipur,Chhattisgarh,diesel,101.32,litre,Goodreturns city pages
+2026-12-31,Rajkot,Gujarat,diesel,97.72,litre,Goodreturns city pages
+2026-12-31,Ranchi,Jharkhand,diesel,101.31,litre,Goodreturns city pages
+2026-12-31,Ratlam,Madhya Pradesh,diesel,99.54,litre,Goodreturns city pages
+2026-12-31,Rohtak,Haryana,diesel,95.75,litre,Goodreturns city pages
+2026-12-31,Salem,Tamil Nadu,diesel,100.43,litre,Goodreturns city pages
+2026-12-31,Shillong,Meghalaya,diesel,94.13,litre,Goodreturns city pages
+2026-12-31,Shimla,Himachal Pradesh,diesel,95.28,litre,Goodreturns city pages
+2026-12-31,Solapur,Maharashtra,diesel,98.52,litre,Goodreturns city pages
+2026-12-31,Srinagar,Jammu and Kashmir,diesel,96.42,litre,Goodreturns city pages
+2026-12-31,Surat,Gujarat,diesel,97.95,litre,Goodreturns city pages
+2026-12-31,Thane,Maharashtra,diesel,97.97,litre,Goodreturns city pages
+2026-12-31,Thiruvananthapuram,Kerala,diesel,104.40,litre,Goodreturns city pages
+2026-12-31,Tirunelveli,Tamil Nadu,diesel,100.52,litre,Goodreturns city pages
+2026-12-31,Udaipur,Rajasthan,diesel,98.41,litre,Goodreturns city pages
+2026-12-31,Ujjain,Madhya Pradesh,diesel,100.06,litre,Goodreturns city pages
+2026-12-31,Vadodara,Gujarat,diesel,97.57,litre,Goodreturns city pages
+2026-12-31,Varanasi,Uttar Pradesh,diesel,95.96,litre,Goodreturns city pages
+2026-12-31,Vellore,Tamil Nadu,diesel,100.24,litre,Goodreturns city pages
+2026-12-31,Vijayawada,Andhra Pradesh,diesel,104.96,litre,Goodreturns city pages
+2026-12-31,Visakhapatnam,Andhra Pradesh,diesel,104.11,litre,Goodreturns city pages
+2026-12-31,Warangal,Telangana,diesel,103.82,litre,Goodreturns city pages
 2026-05-27,Rohtak,Haryana,cng,94.60,kg,Goodreturns city pages
 2026-10-01,Hisar,Haryana,cng,99.80,kg,Goodreturns city pages
 2026-10-01,Nagpur,Maharashtra,cng,102.80,kg,Goodreturns city pages
@@ -5329,7 +5973,6 @@ date,city,state,fuel,price_inr,unit,source
 2026-11-16,Aurangabad,Maharashtra,cng,107.71,kg,Goodreturns city pages
 2026-11-16,Hyderabad,Telangana,cng,116.50,kg,Goodreturns city pages
 2026-11-16,Vijayawada,Andhra Pradesh,cng,107.00,kg,Goodreturns city pages
-2026-11-19,Delhi,Delhi,cng,86.98,kg,Goodreturns city pages
 2026-12-01,Bengaluru,Karnataka,cng,99.50,kg,Goodreturns city pages
 2026-12-01,Dehradun,Uttarakhand,cng,101.00,kg,Goodreturns city pages
 2026-12-01,Dhanbad,Jharkhand,cng,97.00,kg,Goodreturns city pages
@@ -5341,9 +5984,11 @@ date,city,state,fuel,price_inr,unit,source
 2026-12-16,Agra,Uttar Pradesh,cng,111.00,kg,Goodreturns city pages
 2026-12-16,Lucknow,Uttar Pradesh,cng,111.00,kg,Goodreturns city pages
 2026-12-19,Ajmer,Rajasthan,cng,99.33,kg,Goodreturns city pages
+2026-12-19,Delhi,Delhi,cng,86.98,kg,Goodreturns city pages
 2026-12-19,Ghaziabad,Uttar Pradesh,cng,98.59,kg,Goodreturns city pages
 2026-12-19,Gurugram,Haryana,cng,95.01,kg,Goodreturns city pages
 2026-12-19,Kanpur,Uttar Pradesh,cng,101.31,kg,Goodreturns city pages
+2026-12-19,Karnal,Haryana,cng,94.32,kg,Goodreturns city pages
 2026-12-19,Meerut,Uttar Pradesh,cng,98.47,kg,Goodreturns city pages
 2026-12-19,Noida,Uttar Pradesh,cng,98.59,kg,Goodreturns city pages
 2026-12-11,Agartala,Tripura,lpg,1102.50,14.2 kg cylinder,Goodreturns city pages

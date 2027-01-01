@@ -3,12 +3,18 @@
 Daily retail fuel prices for 107 Indian cities: petrol, diesel, CNG and LPG, one row per city, fuel and day.
 
 This is the dataset behind [fuelrate.in/data](https://fuelrate.in/data/), where the same figures are also
-published as a web table. It is refreshed when there are new readings to carry, not on a fixed calendar. The CSV in this repository is written by `build_dataset.py` from
+published as a web table.
+
+The same record is published on three surfaces, refreshed together: this repository, the Zenodo deposit
+(concept DOI **10.5281/zenodo.25616873**), and the Hugging Face dataset. As of this commit all three hold
+6,998 rows covering 27 May 2026 to 31 December 2026. If the row count or the end date here ever disagrees
+with the Zenodo description, this file is the stale one; run `python3 dataset_stats.py --check` to see which
+numbers no longer match. It is refreshed when there are new readings to carry, not on a fixed calendar. The CSV in this repository is written by `build_dataset.py` from
 `cities.json`; `python3 build_dataset.py --check` fails if the file and the script ever disagree.
 
 ## The file
 
-`fuel-prices-history.csv` holds 6,353 rows at this release, one row per reading. `dataset_stats.py` computes every number on this page from that file, and `python3 dataset_stats.py --check` fails if the README and the file disagree.
+`fuel-prices-history.csv` holds 6,998 rows at this release, one row per reading. `dataset_stats.py` computes every number on this page from that file, and `python3 dataset_stats.py --check` fails if the README and the file disagree.
 
 | Column | Meaning |
 | --- | --- |
@@ -27,9 +33,9 @@ across fuels. Petrol and diesel are per litre.
 
 | Fuel | Unit | Cities | Rows | First reading | Last reading |
 | --- | --- | --- | --- | --- | --- |
-| petrol | litre | 107 | 2,616 | 2026-07-22 | 2026-12-28 |
-| diesel | litre | 107 | 2,698 | 2026-07-22 | 2026-12-28 |
-| cng | kg | 33 | 33 | 2026-05-27 | 2026-12-19 |
+| petrol | litre | 107 | 2,938 | 2026-07-22 | 2026-12-31 |
+| diesel | litre | 107 | 3,020 | 2026-07-22 | 2026-12-31 |
+| cng | kg | 34 | 34 | 2026-05-27 | 2026-12-19 |
 | lpg | 14.2 kg cylinder | 106 | 1,006 | 2026-12-11 | 2026-12-28 |
 
 **A missing day means the capture did not run, not that the price stayed the same.** There is no row
@@ -81,8 +87,8 @@ build uses, trimmed to the fields the CSV needs. Only the Python standard librar
 If you use it, this is the sentence to use:
 
 ```
-FuelRate, "Indian city fuel prices, 27 May 2026 to 28 December 2026" (dataset),
-https://fuelrate.in/data/, accessed 29 December 2026.
+FuelRate, "Indian city fuel prices, 27 May 2026 to 31 December 2026" (dataset),
+https://fuelrate.in/data/, accessed 1 January 2027.
 ```
 
 For a table or a chart credit:
