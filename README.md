@@ -7,14 +7,14 @@ published as a web table.
 
 The same record is published on three surfaces, refreshed together: this repository, the Zenodo deposit
 (concept DOI **10.5281/zenodo.25616873**), and the Hugging Face dataset. As of this commit all three hold
-7,011 rows covering 27 May 2026 to 31 December 2026, across 120 places: 107 cities with petrol and diesel, plus 13 smaller towns that carry CNG only. If the row count or the end date here ever disagrees
+7,225 rows covering 27 May 2026 to 1 January 2027, across 120 places: 107 cities with petrol and diesel, plus 13 smaller towns that carry CNG only. If the row count or the end date here ever disagrees
 with the Zenodo description, this file is the stale one; run `python3 dataset_stats.py --check` to see which
 numbers no longer match. It is refreshed when there are new readings to carry, not on a fixed calendar. The CSV in this repository is written by `build_dataset.py` from
 `cities.json`; `python3 build_dataset.py --check` fails if the file and the script ever disagree.
 
 ## The file
 
-`fuel-prices-history.csv` holds 7,011 rows at this release, one row per reading. `dataset_stats.py` computes every number on this page from that file, and `python3 dataset_stats.py --check` fails if the README and the file disagree.
+`fuel-prices-history.csv` holds 7,225 rows at this release, one row per reading. `dataset_stats.py` computes every number on this page from that file, and `python3 dataset_stats.py --check` fails if the README and the file disagree.
 
 | Column | Meaning |
 | --- | --- |
@@ -33,9 +33,9 @@ across fuels. Petrol and diesel are per litre.
 
 | Fuel | Unit | Cities | Rows | First reading | Last reading |
 | --- | --- | --- | --- | --- | --- |
-| petrol | litre | 107 | 2,938 | 2026-07-22 | 2026-12-31 |
-| diesel | litre | 107 | 3,020 | 2026-07-22 | 2026-12-31 |
-| cng | kg | 47 | 47 | 2026-05-27 | 2026-12-19 |
+| petrol | litre | 107 | 3,045 | 2026-07-22 | 2027-01-01 |
+| diesel | litre | 107 | 3,127 | 2026-07-22 | 2027-01-01 |
+| cng | kg | 47 | 47 | 2026-05-27 | 2026-12-30 |
 | lpg | 14.2 kg cylinder | 106 | 1,006 | 2026-12-11 | 2026-12-28 |
 
 **A missing day means the capture did not run, not that the price stayed the same.** There is no row
