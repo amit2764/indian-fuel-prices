@@ -24,7 +24,7 @@ numbers no longer match. It is refreshed when there are new readings to carry, n
 | `fuel` | One of `petrol`, `diesel`, `cng`, `lpg`. |
 | `price_inr` | Retail price in Indian rupees, two decimal places. |
 | `unit` | What the price is for: `litre`, `kg`, or `14.2 kg cylinder`. |
-| `source` | Where the reading came from. Every row currently says `Goodreturns city pages`. |
+| `source` | Where the reading came from, named per row: the city page on Goodreturns for petrol, diesel and LPG, the city gas distributor's own rate notice for CNG, and the PPAC table on the four metro rows read from it. |
 
 CNG is priced per kilogram and LPG per 14.2 kg domestic cylinder, so `price_inr` is not comparable
 across fuels. Petrol and diesel are per litre.
@@ -44,14 +44,16 @@ Three days inside the petrol and diesel range have no readings at all: 28 Novemb
 6 December 2026. LPG starts on 11 December because that is when collection for it began. CNG starts
 earlier, on 27 May 2026, because those rows come from the city gas distributors' own rate notices,
 which each distributor dates to the day it revised the rate; that is also why CNG has one row per
-city rather than one per day, and why it covers 33 cities rather than 100: not every city in the
+city rather than one per day, and why it covers 47 cities rather than all 120 places: not every city in the
 list has a retail CNG network we could source.
 
 ## Where the numbers come from
 
-Each reading is the retail price published on that city's [Goodreturns](https://www.goodreturns.in/petrol-price.html)
-city page, which carries the retail selling price notified by the oil marketing companies. FuelRate
-reads those pages each morning and records what they say.
+Each petrol, diesel and LPG reading is the retail price published on that city's
+[Goodreturns](https://www.goodreturns.in/petrol-price.html) city page, which carries the retail selling
+price notified by the oil marketing companies. Each CNG reading is the rate the city gas distributor
+publishes for its own area, dated to the day the distributor revised it. The `source` column names the
+publisher on every row, and `cities.json` carries the same publisher with each reading.
 
 Petrol and diesel are revised at 6 am by the oil marketing companies. CNG is set by each city's gas
 distributor on its own cycle, and the 14.2 kg LPG cylinder price is revised on the first of the month.

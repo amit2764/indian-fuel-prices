@@ -21,7 +21,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 FUELS = ('petrol', 'diesel', 'cng', 'lpg')
 UNIT = {'petrol': 'litre', 'diesel': 'litre', 'cng': 'kg', 'lpg': '14.2 kg cylinder'}
-SOURCE = 'Goodreturns city pages'
+SOURCE = 'Goodreturns city pages'  # fallback only: each reading carries its own publisher in cities.json
 COLUMNS = ['date', 'city', 'state', 'fuel', 'price_inr', 'unit', 'source']
 
 
@@ -31,12 +31,14 @@ def rows(cities):
     for fuel in FUELS:
         dated = {}
         for c in cities:
-            for d, p in (c.get(fuel) or []):
-                dated.setdefault(d, []).append((c, p))
+            for row in (c.get(fuel) or []):
+                d, p = row[0], row[1]
+                src = row[2] if len(row) > 2 and row[2] else SOURCE
+                dated.setdefault(d, []).append((c, p, src))
         for d in sorted(dated):
-            for c, p in sorted(dated[d], key=lambda x: x[0]['name']):
+            for c, p, src in sorted(dated[d], key=lambda x: x[0]['name']):
                 out.append([d, c['name'].replace(',', ' '), c['state'].replace(',', ' '),
-                            fuel, f'{p:.2f}', UNIT[fuel], SOURCE])
+                            fuel, f'{p:.2f}', UNIT[fuel], src])
     return out
 
 
